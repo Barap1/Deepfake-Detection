@@ -7,6 +7,7 @@ import numpy as np
 from tqdm import tqdm
 from scipy.fftpack import dct
 
+
 def get_files_to_process(spatial_data_dir):
     """Finds all JSON files created by the previous spatial preprocessing script."""
     all_json_files = []
