@@ -6,6 +6,7 @@ import argparse
 from tqdm import tqdm
 from collections import defaultdict
 
+
 def collect_and_categorize_paths(dfdc_dir):
     print("Scanning and categorizing all video files from your local DFDC directory")
     real_videos_set = set()
