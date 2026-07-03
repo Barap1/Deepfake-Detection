@@ -25,7 +25,7 @@ requires PyTorch, OpenCV, dlib, and a trained model checkpoint.
 ## Research Paper
 
 - [Improving Deep Fake Detection: Integrating Spatial, Frequency, and Gradient Analyses](https://github.com/user-attachments/files/21153386/GHP.62.Deepfake.detection.Paper.pdf)
-- [Video Demo & Explanation](https://www.youtube.com/watch?v=yQk6DNldoec)
+- **[Video Demo & Explanation](https://www.youtube.com/watch?v=yQk6DNldoec)**
 
 ## Why I Built This
 
@@ -131,8 +131,8 @@ The app can run a prediction with visualization. This mode shows:
 ## Local Setup
 
 ```bash
-git clone https://github.com/Barap1/Deepfake-Detection.git
-cd Deepfake-Detection
+git clone https://github.com/Barap1/DeepGuard.git
+cd DeepGuard
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
