@@ -13,6 +13,7 @@ from model import DeepfakeDetector
 from dataset import DeepfakeDataset, get_train_transforms, get_val_transforms
 
 
+
 DATA_DIR = 'S:\Deepfake project stuff\processed_data\pde_features'
 NUM_FRAMES = 20 
 IMAGE_SIZE = 224
